@@ -1,0 +1,4 @@
+node_modules/
+results.jsonl
+*.csv
+.whatsapp-outreach-session/

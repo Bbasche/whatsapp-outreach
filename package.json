@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-outreach",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Self-healing WhatsApp Web outreach bot. Sends personalized messages to phone numbers from a CSV, rotates A/B variants, skips invalid numbers, and resumes where it left off.",
+  "keywords": ["whatsapp", "outreach", "automation", "playwright", "sme", "leads"],
+  "license": "MIT",
+  "scripts": {
+    "start": "node outreach.mjs",
+    "dry-run": "node outreach.mjs --csv leads.csv --dry-run",
+    "install:browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
